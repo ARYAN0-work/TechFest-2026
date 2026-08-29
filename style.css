@@ -223,3 +223,34 @@ footer div:last-child {
     display: flex;
     gap: 20px;
 }
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    nav {
+        padding: 20px;
+    }
+
+    nav div {
+        gap: 15px;
+    }
+
+    #home h1 {
+        font-size: 40px;
+    }
+
+    #events > div:last-child {
+        flex-direction: column;
+    }
+
+    #schedule > div:last-child > div {
+        gap: 20px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+}
