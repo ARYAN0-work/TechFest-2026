@@ -175,3 +175,28 @@ article a {
     color: var(--muted-color);
     font-size: 14px;
 }
+
+/* REGISTER */
+
+#register {
+    padding: 80px 30px;
+    text-align: center;
+}
+
+#register h2 {
+    font-size: 45px;
+    margin: 10px 0;
+}
+
+#register p {
+    color: var(--muted-color);
+    margin-bottom: 25px;
+}
+
+#register a {
+    display: inline-block;
+    padding: 12px 20px;
+    background: var(--accent-color);
+    color: #000;
+    font-weight: bold;
+}
