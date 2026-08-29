@@ -200,3 +200,26 @@ article a {
     color: #000;
     font-weight: bold;
 }
+
+/* FOOTER */
+
+footer {
+    padding: 30px;
+    border-top: 1px solid var(--border-color);
+
+    display: flex;
+    justify-content: space-between;
+}
+
+footer a {
+    color: var(--muted-color);
+}
+
+footer a:hover {
+    color: var(--accent-color);
+}
+
+footer div:last-child {
+    display: flex;
+    gap: 20px;
+}
