@@ -209,6 +209,12 @@ footer {
 
     display: flex;
     justify-content: space-between;
+    align-items: center;
+}
+
+footer p {
+    color: var(--muted-color);
+    font-size: 14px;
 }
 
 footer a {
@@ -253,4 +259,17 @@ footer div:last-child {
         gap: 20px;
     }
 
+}
+
+section {
+    max-width: 1200px;
+    margin: auto;
+}
+
+article:hover {
+    border-color: var(--accent-color);
+}
+
+#register a:hover {
+    opacity: 0.8;
 }
