@@ -5,6 +5,7 @@
     --accent-color: #39ff14;
     --border-color: #252525;
     --max-width: 1200px;
+    --surface-color: #111111;
 }
 
 * {
@@ -101,4 +102,41 @@ nav div a:hover {
     background: var(--accent-color);
     color: black;
     font-weight: bold;
+}
+/* EVENTS */
+
+#events {
+    padding: 60px 30px;
+}
+
+#events h2 {
+    margin: 10px 0 30px;
+}
+
+#events > div:last-child {
+    display: flex;
+    gap: 20px;
+}
+
+article {
+    flex: 1;
+    padding: 25px;
+    border: 1px solid var(--border-color);
+    background: var(--surface-color);
+}
+
+article span:first-child {
+    font-size: 30px;
+}
+
+article span:nth-child(2) {
+    color: var(--accent-color);
+}
+
+article p {
+    color: var(--muted-color);
+}
+
+article a {
+    color: var(--accent-color);
 }
